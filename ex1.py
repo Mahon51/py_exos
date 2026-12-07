@@ -4,7 +4,6 @@ import random
 def jouer():
     secret = random.randint(1, 100)
     essais = 0
-
     print("Devinez le nombre")
 
     while True:
