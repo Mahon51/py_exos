@@ -1,0 +1,6 @@
+{
+  "destination": "backup",
+  "sources": [
+    "ex1.py"
+  ]
+}

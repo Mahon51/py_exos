@@ -1,0 +1,5 @@
+2026-12-08 16:59:11,943 [WARNING] __main__ : Élément introuvable : fichier.txt
+2026-12-08 16:59:11,943 [WARNING] __main__ : Élément introuvable : dossier
+2026-12-08 16:59:11,943 [WARNING] __main__ : Élément introuvable : inexistant.txt
+2026-12-08 16:59:11,943 [WARNING] __main__ : Élément introuvable : \etc\shadow
+2026-12-08 17:01:12,869 [INFO] __main__ : Fichier sauvegardé : ex1.py -> backup\ex1.py
